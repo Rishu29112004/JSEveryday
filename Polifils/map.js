@@ -13,7 +13,6 @@ Array.prototype.customMap=function(callback){
 // }
 
 console.log( arr.customMap(n=>n+n))
-console.log( arr.customMap(n=>n+n))
 
 
 
