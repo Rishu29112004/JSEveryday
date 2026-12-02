@@ -12,7 +12,7 @@ Array.prototype.customMap=function(callback){
 //     return value + value
 // }
 
-console.log( arr.customMap(n=>n+n))
+c
 
 
 
