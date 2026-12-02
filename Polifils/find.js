@@ -15,6 +15,13 @@ const products = [
 
 
 
+Array.prototype.myFind= function(callBack){
+    for(let i=0; i<this.length ; i++){
+      if(callBack(this[i])){
+            return  this[i]
+      }
+    }
+}
 
 
 function greater(obj){
