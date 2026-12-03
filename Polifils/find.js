@@ -21,7 +21,7 @@ Array.prototype.myFind= function(callBack){
             return  this[i]
       }
     }
-j
+}
 function greater(obj){
     return obj.price> 25000 && obj.inStock===true
 }
