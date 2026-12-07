@@ -45,6 +45,20 @@ function greater(obj){
 console.log(products.myFind(greater))
 
 
+Array.prototype.myFind= function(callBack){
+    for(let i=0; i<this.length ; i++){
+      if(callBack(this[i])){
+            return  this[i]
+      }
+    }
+}
+function greater(obj){
+    return obj.price> 25000 && obj.inStock===true
+}
+
+
+console.log(products.myFind(greater))
+
 
 
 
