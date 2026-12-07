@@ -53,4 +53,3 @@ console.log(products.myFind(greater))
 
 
 
-
