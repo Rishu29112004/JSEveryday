@@ -29,9 +29,6 @@ function greater(obj){
 
 console.log(products.myFind(greater))
 
-j,yfuyf
-
-
 
 
 
