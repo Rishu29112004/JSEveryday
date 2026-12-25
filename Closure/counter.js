@@ -154,35 +154,35 @@
 
 
 
-function outer(){
-    let name = "Rishu"
+// function outer(){
+//     let name = "Rishu"
 
-    function inner(){
-        console.log(name)
-    }
+//     function inner(){
+//         console.log(name)
+//     }
 
-    return inner
-}
+//     return inner
+// }
  
-const res= outer()
-res()
+// const res= outer()
+// res()
 
 
 
 
-function counter (){
-    let number = 0
+// function counter (){
+//     let number = 0
     
-    function inner(){
-        number++
-        console.log(number)
-    }
-    return inner
-}
+//     function inner(){
+//         number++
+//         console.log(number)
+//     }
+//     return inner
+// }
 
-const increment=counter()
-increment()
-increment()
-increment()
-increment()
-increment()
+// const increment=counter()
+// increment()
+// increment()
+// increment()
+// increment()
+// increment()
