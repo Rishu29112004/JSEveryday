@@ -154,7 +154,35 @@
 
 
 
+function outer(){
+    let name = "Rishu"
 
+    function inner(){
+        console.log(name)
+    }
 
-
+    return inner
+}
  
+const res= outer()
+res()
+
+
+
+
+function counter (){
+    let number = 0
+    
+    function inner(){
+        number++
+        console.log(number)
+    }
+    return inner
+}
+
+const increment=counter()
+increment()
+increment()
+increment()
+increment()
+increment()
